@@ -1,0 +1,7 @@
+# folder
+.idea
+node_modules
+
+# file
+package-lock.json
+.env
